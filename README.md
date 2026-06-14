@@ -1,3 +1,5 @@
+![Cover](cover.png)
+
 # rand — Random Data Generator CLI
 
 Generate **passwords, UUIDs, integers, floats, strings, lorem ipsum, hex dumps, MAC addresses, colors, tokens, and more** — all from the command line.
